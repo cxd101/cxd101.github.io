@@ -19,7 +19,7 @@ window.CXD_CONTENT = {
     { label: "方法论", href: "#method" },
     { label: "咨询服务", href: "#services" },
     { label: "理论依据", href: "#theory" },
-    { label: "聊聊你的社区 ↗", href: "#contact", style: "pill" }
+    { label: "聊聊你的社区 ↗", href: "mailto:nodexy+cxd101@gmail.com", style: "pill" }
   ],
   hero: {
     eyebrow: "Community Experience Designer",
